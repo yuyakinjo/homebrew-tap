@@ -1,6 +1,6 @@
 cask "git-squid" do
-  version "2026.12.30151"
-  sha256 "85d32a4bcf8895ee5809a56a411423f1763f38f98045cffae448f215fb47e850"
+  version "2026.12.41853"
+  sha256 "dea5bb5f04839b20c23d1eaf5639f9ca9d4fc60996c97fee35bf0af27443aaac"
 
   url "https://github.com/yuyakinjo/homebrew-tap/releases/download/git-squid-v#{version}/GitSquid_#{version}_aarch64.zip"
   name "GitSquid"
